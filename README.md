@@ -1,12 +1,15 @@
 # CIS606 Material
 
-Course materials and project work for CIS 606 at Colorado State University (Master of Computer Information Systems).
+Course materials and class demos for CIS 606 at Colorado State University (Master of Computer Information Systems).
 
-## Project goal
-Test my technology to improve my academic skills. 
+## Contents
+- `DataTypeDemo.java`: demonstrates Java data types
+- `WhileLoop.java`: examples of while loops
+- `WhileScope.java`: variable scope inside loops
 
 ## Tools and technologies
-- Python, SQL, Excel, KNIME, Tableau
+- Java
+- Git and GitHub
 
-## Results
-Report that shows how new technology can influence and cut down the burden of producing new academic research papers. 
+## Goal
+Practice core Java programming concepts from class and keep my course work organized in one place.
