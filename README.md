@@ -13,3 +13,5 @@ Course materials and class demos for CIS 606 at Colorado State University (Maste
 
 ## Goal
 Practice core Java programming concepts from class and keep my course work organized in one place.
+
+Last updated: December 2026 – added notes on running the Java demos.
